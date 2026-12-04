@@ -72,19 +72,19 @@
 
 
 //Class Function & Constructor.
-class lapy(var Brand: String, val Model: String, var TGP: Int, var Price: Int ) {
+class Lapy(var brand: String, val model: String, var tgp: Int, var price: Int ) {
 
     fun laptop(){
-        println("$Brand laptop $Model Serise with $TGP TGP Watt.")
-        println("Price : $Price")
+        println("$brand laptop $model Series with $tgp TGP Watt.")
+        println("Price : $price")
     }
 }
 
 fun main(){
 
-    val lap1 = lapy(Brand = "Asus", Model = "TUF", TGP = 145, Price = 79999)
+    val lap1 = Lapy(brand = "Asus", model = "TUF", tgp = 145, price = 79999)
     lap1.laptop()
-    val lap2 = lapy(Brand = "Lenevo", Model = "LOQ", TGP = 145, Price = 75999)
+    val lap2 = Lapy(brand = "Lenovo", model = "LOQ", tgp = 145, price = 75999)
     lap2.laptop()
 
 }
