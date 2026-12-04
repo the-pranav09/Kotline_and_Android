@@ -72,19 +72,36 @@
 
 
 //Class Function & Constructor.
-class Lapy(var brand: String, val model: String, var tgp: Int, var price: Int ) {
+// Primary Constructor.
+//class Lapy(var brand: String, val model: String, var tgp: Int, var price: Int ) {
+//
+//    fun laptop(){
+//        println("$brand laptop $model Series with $tgp TGP Watt.")
+//        println("Price : $price")
+//    }
+//}
+//
+//fun main(){
+//
+//    val lap1 = Lapy(brand = "Asus", model = "TUF", tgp = 145, price = 79999)
+//    lap1.laptop()
+//    val lap2 = Lapy(brand = "Lenovo", model = "LOQ", tgp = 145, price = 75999)
+//    lap2.laptop()
+//
+//}
 
-    fun laptop(){
-        println("$brand laptop $model Series with $tgp TGP Watt.")
-        println("Price : $price")
+
+// use of inti block.
+class Car(var brand: String){
+
+    var formatteName =""
+
+    init {
+        formatteName = brand.uppercase() 
+        print(formatteName)
     }
 }
 
-fun main(){
-
-    val lap1 = Lapy(brand = "Asus", model = "TUF", tgp = 145, price = 79999)
-    lap1.laptop()
-    val lap2 = Lapy(brand = "Lenovo", model = "LOQ", tgp = 145, price = 75999)
-    lap2.laptop()
-
+fun main() {
+    val car1 = Car(brand = "BMW")
 }
