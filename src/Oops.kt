@@ -92,16 +92,47 @@
 
 
 // use of inti block.
-class Car(var brand: String){
+//class Car(var brand: String){
+//
+//    var formatteName =""
+//
+//    init {
+//        formatteName = brand.uppercase()
+//        print(formatteName)
+//    }
+//}
+//
+//fun main() {
+//    val car1 = Car(brand = "BMW")
+//}
 
-    var formatteName =""
 
-    init {
-        formatteName = brand.uppercase() 
-        print(formatteName)
-    }
-}
+// Data Class.
+//data class Games(
+//
+//    var Gname : String,
+//    var Gprice: Int,
+//    var Gtype: String
+//)
+//
+//fun main(){
+//
+//    var g1 = Games("Spider-Man", 2999, "AAA")
+//    println(g1)
+//
+//    var offer = g1.copy(Gprice = 1999) //Change the value and create new oblject.
+//    println(offer)
+//
+//    var (Gname, Gprice, Gtype) = g1
+//    println("$Gname Price: ₹$Gprice")
+//}
 
-fun main() {
-    val car1 = Car(brand = "BMW")
+// Lambda().
+
+fun main(){
+    var add: (Int, Int) -> Int = {a,b -> a+b}
+    println(add(4, 20))
+
+    var square: (Int) -> Int = {a -> a*a}
+    println(square(3))
 }
